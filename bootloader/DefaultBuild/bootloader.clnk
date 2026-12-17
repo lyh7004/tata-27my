@@ -1,0 +1,50 @@
+-Input=DefaultBuild\cstart.obj
+-Input=DefaultBuild\stkinit.obj
+-Input=DefaultBuild\r_main.obj
+-Input=DefaultBuild\r_systeminit.obj
+-Input=DefaultBuild\r_cg_cgc.obj
+-Input=DefaultBuild\r_cg_cgc_user.obj
+-Input=DefaultBuild\r_cg_wdt.obj
+-Input=DefaultBuild\r_cg_wdt_user.obj
+-Input=DefaultBuild\r_cg_port.obj
+-Input=DefaultBuild\r_cg_port_user.obj
+-Input=DefaultBuild\r_cg_pfdl.obj
+-Input=DefaultBuild\bsp.obj
+-Input=DefaultBuild\can.obj
+-Input=DefaultBuild\cmq.obj
+-Input=DefaultBuild\flash_interface.obj
+-Input=DefaultBuild\port.obj
+-Input=DefaultBuild\server.obj
+-Input=DefaultBuild\utility.obj
+-Input=DefaultBuild\iso14229server.obj
+-Input=DefaultBuild\isotp.obj
+-Input=DefaultBuild\r_cg_timer.obj
+-Input=DefaultBuild\r_cg_timer_user.obj
+-LIBrary=FSL\fsl.lib
+-LIBrary=PFDL\pfdl.lib
+-LIBrary="..\..\autocrypt\lib\260914_TDM-SWRC_MCU_aesf_lib (1)\260914_TDM-SWRC_MCU_aesf_lib\TDM-SWRC_MCU_aesf_lib\TDM-SWRC_MCU_aesf_lib\aesf\TDM-SWRC_aesf_lib.lib"
+-SECURITY_ID=00000000000000000000
+-DEVICE=C:\Tools (x86)\Renesas Electronics\CS+\CC\Device\RL78\Devicefile\DR5F10BLG.DVF
+-DEBug
+-NOCOmpress
+-NOOPtimize
+-OUtput=DefaultBuild\bootloader.abs
+-LIBrary=C:\Tools (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.07.00\lib\rl78em4s.lib
+-LIBrary=C:\Tools (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.07.00\lib\malloc_n.lib
+-LIBrary=C:\Tools (x86)\Renesas Electronics\CS+\CC\CC-RL\V1.07.00\lib\rl78em4r.lib
+-OCDBG=04
+-USER_OPT_BYTE=FFFFE8
+-LISt=DefaultBuild\bootloader.map
+-STARt=.constfBL_VERSION_f/000D8,.text,.data,.sdata,.RLIB,.SLIB,FSL_FCD,FSL_RCD,FSL_BCD,FSL_BECD,FSL_FECD/000DC,PFDL_COD/00800,.textf/04000,.const,.constf/0C000,.dataR,.bss/FE700,.sdataR,.sbss/FFE20
+-ROm=.data=.dataR
+-ROm=.sdata=.sdataR
+-NOMessage
+-MEMory=High
+-NOLOgo
+-end
+-Input=DefaultBuild\bootloader.abs
+-OUtput=DefaultBuild\bootloader.mot
+-FOrm=Stype
+-NOMessage
+-exit
+
